@@ -131,7 +131,7 @@ description: 플래닛어스 전용 명령어를 설명합니다.
 <tr><td><code>/n king</code></td><td>국왕의 모든 명령어를 확인합니다</td></tr>
 <tr><td><code>/n add &lt;마을이름&gt;</code></td><td><code>&lt;마을이름&gt;</code> 마을을 국가로 초대합니다. 수락하면 마을이 국가에 편입됩니다</td></tr>
 <tr><td><code>/n remove &lt;마을이름&gt;</code></td><td><code>&lt;마을이름&gt;</code> 마을을 국가에서 추방합니다</td></tr>
-<tr><td><code>/n set spawn</code></td><td>현재 서 있는 위치를 국가 스폰으로 지정합니다. 국가 스폰은 국가 영토 안이라면 마을에 상관없이 어디든 지정할 수 있지만, 현재 스폰에서 최대 1천 블록까지만 옮길 수 있습니다</td></tr>
+<tr><td><code>/n set spawn</code></td><td>현재 서 있는 위치를 국가 스폰으로 지정합니다. 국가 스폰은 국가 영토 안이라면 마을에 상관없이 어디든 지정할 수 있지만, 현재 스폰에서 최대 2천 블록('집결' 연구 시 4천 블록)까지만 옮길 수 있으며, 이동 거리에 비례한 비용이 국고에서 지불됩니다. 자세한 조건은 [제약사항](/docs/unique/restricted)을 확인하세요</td></tr>
 <tr><td><code>/n set</code></td><td>SET 구문과 관련된 명령어들을 나열합니다</td></tr>
 <tr><td><code>/n ally</code></td><td>국가 동맹 설정을 엽니다</td></tr>
 <tr><td><code>/n enemy add &lt;국가이름&gt;</code></td><td><code>&lt;국가이름&gt;</code>을 적대합니다. <code>&lt;국가이름&gt;</code> 국가원의 네임태그가 빨간색으로 표시되며, 적대국 국가원은 국가 영토에 들어올 수 없습니다</td></tr>
@@ -165,12 +165,12 @@ description: 플래닛어스 전용 명령어를 설명합니다.
 <tr><td><code>/타우니초기화 &lt;옵션&gt;</code></td><td>마을, 국가의 외교 관계와 트러스트, 잠수 유저를 관리합니다. 무법자, 트러스트, 동맹국, 적대국을 초기화합니다</td></tr>
 <tr><td><code>/시장승계</code></td><td>시장이 오래 접속하지 않으면 다른 마을원이 <code>/시장승계</code> 명령어로 시장직을 승계받을 수 있습니다. 시장의 미접속 25일차부터 부시장이 승계받을 수 있습니다. 30일차부터는 일반 마을원도 승계받을 수 있습니다. 승계받을 부시장이 없는 마을은 일반 마을원도 25일차부터 승계받을 수 있습니다. 서버 측에서 마을 시장을 임의로 교체해 드리지 않습니다</td></tr>
 <tr><td><code>/tsethome</code></td><td>개인 마을 홈을 지정합니다. 자기 마을 안에서만 사용할 수 있습니다</td></tr>
-<tr><td><code>/thome</code></td><td>개인 마을 홈으로 이동합니다. 자기 마을 스폰 근처 16블록 안에서만 마을 홈으로 이동할 수 있습니다</td></tr>
+<tr><td><code>/thome</code></td><td>개인 마을 홈으로 이동합니다. 자기 마을 땅 안에서만 사용할 수 있으며, 전쟁 당사국은 전쟁 시간 동안 사용할 수 없습니다</td></tr>
 <tr><td><code>/국가공지 [공지 메시지]</code></td><td>국가 공지 메시지를 설정합니다. 국가원이 들어올 때 나오는 타이틀 메시지입니다</td></tr>
-<tr><td><code>/국가방송 [공지 메시지]</code></td><td>국가원 전체에게 공지문을 보냅니다. 150골드를 소모해 국가원들에게 실시간으로 타이틀 메시지를 보여 줍니다</td></tr>
+<tr><td><code>/국가방송 [공지 메시지]</code></td><td>국가원 전체에게 공지문을 보냅니다. 100골드를 소모해 국가원들에게 실시간으로 타이틀 메시지를 보여 줍니다. 왕, 총리, 지휘관만 사용할 수 있습니다</td></tr>
 <tr><td><code>/국가스폰위치</code></td><td>자기 국가의 스폰 위치를 확인합니다</td></tr>
 <tr><td><code>/마을방송</code></td><td>마을원 전체에게 공지를 보냅니다</td></tr>
-<tr><td><code>/psethome</code>, <code>/phome</code></td><td><code>/tsethome</code>과 같은 역할이며, Basic 랭크부터 사용할 수 있습니다. Basic 랭크는 사용할 때마다 10골드가 소모됩니다</td></tr>
+<tr><td><code>/psethome</code>, <code>/phome</code></td><td><code>/tsethome</code>과 같은 역할이며, Basic 랭크부터 사용할 수 있습니다. <code>/psethome</code>으로 설정할 때 250골드가 소모되며, Basic 랭크는 <code>/phome</code>을 사용할 때마다 10골드가 소모됩니다</td></tr>
 <tr><td><code>/자동언클레임</code> / <code>/자동언클레임해제</code></td><td>서 있는 청크를 자동으로 포기합니다 / 취소합니다</td></tr>
 <tr><td><code>/lft</code></td><td>가입할 마을을 찾는 메시지를 자동으로 보냅니다</td></tr>
 <tr><td><code>/lfr</code></td><td>마을원을 모집한다는 메시지를 자동으로 보냅니다</td></tr>
