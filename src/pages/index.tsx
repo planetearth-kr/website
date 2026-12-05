@@ -22,7 +22,7 @@ export default function Home() {
   const stats = [
     ['49,000+', translate({id: 'home.stats.totalPlayers', message: '누적 접속'})],
     ['18,000+', translate({id: 'home.stats.discordMembers', message: '디스코드 멤버'})],
-    ['571', translate({id: 'home.stats.peakPlayers', message: '최고 동시 접속'})],
+    ['615', translate({id: 'home.stats.peakPlayers', message: '최고 동시 접속'})],
     ['330+', translate({id: 'home.stats.towns', message: '마을'})],
   ];
   const screenshots = [
