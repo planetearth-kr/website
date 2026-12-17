@@ -20,7 +20,7 @@ export default function Home() {
     failed: translate({id: 'home.copyFailed', message: '자동으로 복사하지 못했습니다. 선택된 주소를 직접 복사하세요'}),
   };
   const stats = [
-    ['49,000+', translate({id: 'home.stats.totalPlayers', message: '누적 접속'})],
+    ['50,000+', translate({id: 'home.stats.totalPlayers', message: '누적 접속'})],
     ['18,000+', translate({id: 'home.stats.discordMembers', message: '디스코드 멤버'})],
     ['615', translate({id: 'home.stats.peakPlayers', message: '최고 동시 접속'})],
     ['330+', translate({id: 'home.stats.towns', message: '마을'})],
