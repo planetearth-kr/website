@@ -109,7 +109,7 @@ description: 플래닛어스 전용 명령어를 설명합니다.
 <tr><td><code>/t claim</code></td><td>현재 서 있는 야생 땅을 점유합니다. 20원부터 시작하며, 마을이 소유한 청크 수에 비례해 가격이 올라갑니다</td></tr>
 <tr><td><code>/t unclaim</code></td><td>현재 서 있는 마을 땅을 점유 해제합니다. 점유를 해제하면 야생 땅으로 돌아갑니다</td></tr>
 <tr><td><code>/t withdraw &lt;금액&gt;</code></td><td>마을 금고에서 <code>&lt;금액&gt;</code>만큼의 돈을 출금합니다</td></tr>
-<tr><td><code>/t rank add &lt;플레이어&gt; &lt;랭크&gt;</code></td><td>플레이어에게 <code>&lt;랭크&gt;</code> 권한을 부여합니다. 사용 가능한 랭크: 부시장, 부관, 사무관</td></tr>
+<tr><td><code>/t rank add &lt;플레이어&gt; &lt;랭크&gt;</code></td><td>플레이어에게 <code>&lt;랭크&gt;</code> 권한을 부여합니다. 사용 가능한 랭크: 부시장, 행정관, 사무관</td></tr>
 <tr><td><code>/t rank remove &lt;플레이어&gt; &lt;랭크&gt;</code></td><td>플레이어의 <code>&lt;랭크&gt;</code> 권한을 박탈합니다</td></tr>
 <tr><td><code>/t trust add &lt;플레이어&gt;</code></td><td><code>&lt;플레이어&gt;</code>에게 TRUST 권한을 부여합니다. TRUST 권한이 있는 유저는 마을 소속이 아니어도 마을에서 블록 설치/파괴와 상자 열기를 할 수 있습니다. TRUST 권한은 개인 플롯 권한보다 우선하는 가장 높은 권한입니다</td></tr>
 <tr><td><code>/t trust remove &lt;플레이어&gt;</code></td><td><code>&lt;플레이어&gt;</code>의 TRUST 권한을 박탈합니다</td></tr>
@@ -136,8 +136,8 @@ description: 플래닛어스 전용 명령어를 설명합니다.
 <tr><td><code>/n ally</code></td><td>국가 동맹 설정을 엽니다</td></tr>
 <tr><td><code>/n enemy add &lt;국가이름&gt;</code></td><td><code>&lt;국가이름&gt;</code>을 적대합니다. <code>&lt;국가이름&gt;</code> 국가원의 네임태그가 빨간색으로 표시되며, 적대국 국가원은 국가 영토에 들어올 수 없습니다</td></tr>
 <tr><td><code>/n enemy remove &lt;국가이름&gt;</code></td><td><code>&lt;국가이름&gt;</code> 국가를 더 이상 적대하지 않습니다</td></tr>
-<tr><td><code>/n merge &lt;국가이름&gt;</code></td><td><code>&lt;국가이름&gt;</code> 국가에 자신의 국가와 합병할 것을 요청합니다. 수락하면 <code>&lt;국가이름&gt;</code> 국가는 해체됩니다. 새 수도와 거리가 1만 블록 이상인 마을은 국가에서 자동으로 추방됩니다. 명령어를 입력하는 플레이어가 국왕, 부왕 랭크를 둘 다 가지고 있으면 합병할 수 없습니다</td></tr>
-<tr><td><code>/n rank add &lt;플레이어&gt; &lt;랭크&gt;</code></td><td>플레이어에게 <code>&lt;랭크&gt;</code> 권한을 부여합니다. 사용 가능한 랭크: 부왕, 부관, 외교관, 지휘관</td></tr>
+<tr><td><code>/n merge &lt;국가이름&gt;</code></td><td><code>&lt;국가이름&gt;</code> 국가에 자신의 국가와 합병할 것을 요청합니다. 수락하면 <code>&lt;국가이름&gt;</code> 국가는 해체됩니다. 새 수도와 거리가 1만 블록 이상인 마을은 국가에서 자동으로 추방됩니다. 명령어를 입력하는 플레이어가 국왕, 대신 랭크를 둘 다 가지고 있으면 합병할 수 없습니다</td></tr>
+<tr><td><code>/n rank add &lt;플레이어&gt; &lt;랭크&gt;</code></td><td>플레이어에게 <code>&lt;랭크&gt;</code> 권한을 부여합니다. 사용 가능한 랭크: 대신, 부관, 외교관, 지휘관</td></tr>
 </tbody>
 </table>
 
@@ -167,7 +167,7 @@ description: 플래닛어스 전용 명령어를 설명합니다.
 <tr><td><code>/tsethome</code></td><td>개인 마을 홈을 지정합니다. 자기 마을 안에서만 사용할 수 있습니다</td></tr>
 <tr><td><code>/thome</code></td><td>개인 마을 홈으로 이동합니다. 자기 마을 땅 안에서만 사용할 수 있으며, 전쟁 당사국은 전쟁 시간 동안 사용할 수 없습니다</td></tr>
 <tr><td><code>/국가공지 [공지 메시지]</code></td><td>국가 공지 메시지를 설정합니다. 국가원이 들어올 때 나오는 타이틀 메시지입니다</td></tr>
-<tr><td><code>/국가방송 [공지 메시지]</code></td><td>국가원 전체에게 공지문을 보냅니다. 100골드를 소모해 국가원들에게 실시간으로 타이틀 메시지를 보여 줍니다. 왕, 총리, 지휘관만 사용할 수 있습니다</td></tr>
+<tr><td><code>/국가방송 [공지 메시지]</code></td><td>국가원 전체에게 공지문을 보냅니다. 100골드를 소모해 국가원들에게 실시간으로 타이틀 메시지를 보여 줍니다. 왕, 총리, 대신, 지휘관만 사용할 수 있습니다</td></tr>
 <tr><td><code>/국가스폰위치</code></td><td>자기 국가의 스폰 위치를 확인합니다</td></tr>
 <tr><td><code>/마을방송</code></td><td>마을원 전체에게 공지를 보냅니다</td></tr>
 <tr><td><code>/psethome</code>, <code>/phome</code></td><td><code>/tsethome</code>과 같은 역할이며, Basic 랭크부터 사용할 수 있습니다. <code>/psethome</code>으로 설정할 때 250골드가 소모되며, Basic 랭크는 <code>/phome</code>을 사용할 때마다 10골드가 소모됩니다</td></tr>
